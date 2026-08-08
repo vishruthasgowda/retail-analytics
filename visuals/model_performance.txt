@@ -1,0 +1,4 @@
+Revenue Prediction Model - Random Forest Regressor
+R^2 Score: 0.865
+RMSE: 165.03
+MAE: 114.70
